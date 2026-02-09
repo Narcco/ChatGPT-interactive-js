@@ -4,145 +4,450 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
+    <title>Alex Carter | Product Designer</title>
   </head>
   <body>
-    <nav>
-      <div class="main-content-navbar">
-        <div class="burger-menu">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
-        <h3>New chat</h3>
-        <div class="plus">
-          <div class="line-0"></div>
-          <div class="line-1"></div>
-        </div>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="logo" href="#top">Alex Carter</a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+          Menu
+        </button>
+        <nav class="nav-links" id="primary-nav">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="cta" href="mailto:alex.carter@email.com">Let’s Talk</a>
       </div>
-      <div id="active">
-        <button class="close-menu-btn" onclick="remove()">x</button>
-      </div>
-    </nav>
-    <div class="all-nothers">
-      <div id="main-menu">
-        <div class="top-menu">
-          <button class="New-chat">
-            <span class="New-chat-plus">+</span>
-            <span>New chat</span>
-          </button>
-          <p class="menu-p">
-            History is temporarily unavailable. We're working to restore this
-            feature as soon as <br />
-            possible.
-          </p>
-        </div>
-        <div class="buttom-menu">
-          <button>
-            <ion-icon name="person-outline"></ion-icon>Upgrade to Plus
-          </button>
-          <button>
-            <ion-icon name="open-outline" style="width: 1.1rem"></ion-icon
-            >updates & FAQ
-          </button>
-          <button>
-            <ion-icon name="log-out-outline" style="width: 1.3rem"></ion-icon
-            >Log out
-          </button>
-        </div>
-      </div>
-      <div class="info-container">
-        <div id="toast"><span>You need to write somthing</span></div>
-        <div class="info" id="info">
-          <h1>ChatGPT</h1>
-          <div class="cards">
-            <div class="card-info">
-              <h2><ion-icon name="sunny-outline"></ion-icon>Examples</h2>
-              <div class="mini-buttons">
-                <button class="mini-button clickable button-1" id="button-1">
-                  "Explain quantum computing in simple terms" →
-                </button>
-                <button class="mini-button clickable button-2" id="button-2">
-                  "Got any creative ideas for a 10 year old’s birthday?" →
-                </button>
-                <button class="mini-button clickable button-3" id="button-3">
-                  "How do I make an HTTP request in Javascript?" →
-                </button>
-              </div>
-            </div>
-            <div class="card-info">
-              <h2><ion-icon name="flash-outline"></ion-icon>Capabilities</h2>
-              <div class="mini-buttons">
-                <button class="mini-button">
-                  Remembers what user said earlier in the conversation
-                </button>
-                <button class="mini-button">
-                  Allows user to provide follow-up corrections
-                </button>
-                <button class="mini-button">
-                  Trained to decline inappropriate requests
-                </button>
-              </div>
-            </div>
-            <div class="card-info card-3" id="card">
-              <h2><ion-icon name="warning-outline"></ion-icon>Limitations</h2>
-              <div class="mini-buttons">
-                <button class="mini-button">
-                  May occasionally generate incorrect information
-                </button>
-                <button class="mini-button">
-                  May occasionally produce harmful instructions or biased
-                  content
-                </button>
-                <button class="mini-button">
-                  Limited knowledge of world and events after 2021
-                </button>
-              </div>
-            </div>
-            <div class="card-bott"></div>
-          </div>
-        </div>
-      </div>
+    </header>
 
-      <div class="footer">
-        <div class="footer-container">
-          <div class="input">
-            <input type="text" id="footer-input" /><svg
-              id="send-btn"
-              stroke="currentColor"
-              fill="none"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              class="h-4 w-4 mr-1"
-              height="1em"
-              width="1em"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <line x1="22" y1="2" x2="11" y2="13"></line>
-              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-            </svg>
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-edit-key="heroEyebrow">Product Designer · San Francisco, CA</p>
+            <h1 data-edit-key="heroTitle">Designing clear, inclusive digital products that scale.</h1>
+            <p class="hero-subtitle" data-edit-key="heroSubtitle">
+              I help growth-stage teams turn complex workflows into intuitive experiences. Most recently at
+              Horizon Labs, I led redesigns that improved activation by 28% and reduced churn by 16%.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#projects">View Work</a>
+              <a class="btn ghost" href="#contact">Download Resume</a>
+            </div>
+            <div class="hero-meta">
+              <div>
+                <span class="meta-label">Email</span>
+                <span data-edit-key="heroEmail">alex.carter@email.com</span>
+              </div>
+              <div>
+                <span class="meta-label">Portfolio</span>
+                <span data-edit-key="heroPortfolio">alexcarter.design</span>
+              </div>
+              <div>
+                <span class="meta-label">LinkedIn</span>
+                <span data-edit-key="heroLinkedIn">linkedin.com/in/alexcarter</span>
+              </div>
+            </div>
           </div>
-          <p>
-            <a>ChatGPT Mar 14 Version.</a> Free Research Preview. Our goal is to
-            make AI systems more natural and safe to interact with. Your
-            feedback will help us improve.
-          </p>
+          <div class="hero-card">
+            <div class="profile-card">
+              <div class="profile-image" aria-hidden="true">AC</div>
+              <h2 data-edit-key="profileName">Alex Carter</h2>
+              <p data-edit-key="profileRole">Product Designer specializing in fintech and B2B SaaS.</p>
+              <div class="profile-highlights">
+                <div>
+                  <strong data-edit-key="profileYears">8+</strong>
+                  <span data-edit-key="profileYearsLabel">Years experience</span>
+                </div>
+                <div>
+                  <strong data-edit-key="profileLaunches">30+</strong>
+                  <span data-edit-key="profileLaunchesLabel">Product launches</span>
+                </div>
+                <div>
+                  <strong data-edit-key="profileTeams">12</strong>
+                  <span data-edit-key="profileTeamsLabel">Cross-functional teams</span>
+                </div>
+              </div>
+              <a class="btn secondary" href="#contact">Schedule a call</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="container highlights-grid">
+          <div>
+            <h3>Strategic partner</h3>
+            <p>
+              Translate business goals into measurable, user-centered outcomes with clear success metrics.
+            </p>
+          </div>
+          <div>
+            <h3>Design systems</h3>
+            <p>
+              Build scalable component libraries and governance to streamline teams and accelerate delivery.
+            </p>
+          </div>
+          <div>
+            <h3>End-to-end execution</h3>
+            <p>
+              Own discovery, prototyping, and handoff with continuous research to validate the right solutions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container split">
+          <div>
+            <h2>About</h2>
+            <p data-edit-key="aboutParagraphOne">
+              I’m a product designer with a background in human-centered research, UX strategy, and design
+              operations. I thrive in collaborative environments, and I love turning messy, ambiguous problems
+              into elegant, testable experiences.
+            </p>
+            <p data-edit-key="aboutParagraphTwo">
+              In my current role at Horizon Labs, I partnered with product, engineering, and data teams to
+              launch a multi-tenant dashboard for enterprise clients, resulting in a 35% increase in weekly
+              active usage.
+            </p>
+          </div>
+          <div class="about-details">
+            <h3>Core specialties</h3>
+            <ul>
+              <li>UX strategy and journey mapping</li>
+              <li>Design systems and accessibility</li>
+              <li>Research planning and synthesis</li>
+              <li>Product analytics and experimentation</li>
+            </ul>
+            <div class="download-card">
+              <h4>Resume PDF</h4>
+              <p>Updated September 2024 · 2 pages</p>
+              <a class="btn primary" href="#contact">Request a copy</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section alt">
+        <div class="container">
+          <h2>Experience</h2>
+          <div class="timeline">
+            <article>
+              <div class="timeline-meta">
+                <h3>Horizon Labs</h3>
+                <span>Lead Product Designer · 2021 — Present</span>
+              </div>
+              <ul>
+                <li>Led design strategy for the enterprise onboarding suite, increasing activation by 28%.</li>
+                <li>Built a scalable design system adopted by 7 product teams across 3 business units.</li>
+                <li>Mentored a team of 4 designers through structured critique and growth plans.</li>
+              </ul>
+            </article>
+            <article>
+              <div class="timeline-meta">
+                <h3>OpenWave Finance</h3>
+                <span>Senior UX Designer · 2018 — 2021</span>
+              </div>
+              <ul>
+                <li>Redesigned the lending application flow, reducing drop-off by 22%.</li>
+                <li>Partnered with data scientists to improve experiment velocity by 40%.</li>
+                <li>Conducted quarterly research summits with executive stakeholders.</li>
+              </ul>
+            </article>
+            <article>
+              <div class="timeline-meta">
+                <h3>Studio North</h3>
+                <span>Product Designer · 2016 — 2018</span>
+              </div>
+              <ul>
+                <li>Delivered 12+ client product launches across healthcare and retail.</li>
+                <li>Developed design sprints and facilitation tools for distributed teams.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Selected projects</h2>
+            <a class="text-link" href="#contact">View case studies →</a>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-tag">Fintech</div>
+              <h3>Unified onboarding platform</h3>
+              <p>
+                Reimagined the onboarding flow for enterprise customers, consolidating five tools into a
+                single experience.
+              </p>
+              <ul>
+                <li>28% lift in activation</li>
+                <li>3 weeks saved per implementation</li>
+              </ul>
+            </article>
+            <article class="project-card">
+              <div class="project-tag">B2B SaaS</div>
+              <h3>Design system modernization</h3>
+              <p>
+                Built a modular component library and governance model to align eight product squads.
+              </p>
+              <ul>
+                <li>45% faster handoff cycles</li>
+                <li>AA accessibility compliance</li>
+              </ul>
+            </article>
+            <article class="project-card">
+              <div class="project-tag">Analytics</div>
+              <h3>Customer intelligence dashboard</h3>
+              <p>
+                Created a data storytelling experience that empowered teams to act on customer health signals.
+              </p>
+              <ul>
+                <li>16% reduction in churn</li>
+                <li>90% stakeholder satisfaction</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section alt">
+        <div class="container split">
+          <div>
+            <h2>Skills & tools</h2>
+            <p data-edit-key="skillsIntro">
+              I pair qualitative insight with quantitative data to inform design decisions. My toolkit covers
+              facilitation, prototyping, and product analytics.
+            </p>
+            <div class="skill-tags">
+              <span>UX Strategy</span>
+              <span>Design Systems</span>
+              <span>Prototyping</span>
+              <span>Accessibility</span>
+              <span>Research Ops</span>
+              <span>Storytelling</span>
+              <span>Figma</span>
+              <span>Webflow</span>
+              <span>Notion</span>
+            </div>
+          </div>
+          <div class="skill-list">
+            <div>
+              <h3>Capabilities</h3>
+              <ul>
+                <li>Discovery workshops</li>
+                <li>Product vision & roadmaps</li>
+                <li>Wireframing & rapid prototyping</li>
+                <li>Usability testing</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Industries</h3>
+              <ul>
+                <li>Fintech & payments</li>
+                <li>Enterprise SaaS</li>
+                <li>Healthcare</li>
+                <li>Marketplace platforms</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div>
+            <h2>Education</h2>
+            <div class="education-card">
+              <h3>Rhode Island School of Design</h3>
+              <p>BFA, Industrial Design · 2012 — 2016</p>
+              <p>Honors: Global Design Fellowship, RISD Museum Award.</p>
+            </div>
+            <div class="education-card">
+              <h3>Google UX Certificate</h3>
+              <p>Professional Certificate · 2020</p>
+            </div>
+          </div>
+          <div class="quote-card">
+            <p data-edit-key="testimonialQuote">
+              “Alex brings a rare mix of rigor and empathy. Their work consistently balances business impact
+              with user delight.”
+            </p>
+            <span data-edit-key="testimonialAuthor">— Priya Patel, VP of Product at Horizon Labs</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="updates" class="section alt">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Updates & achievements</h2>
+            <span class="text-link">Keep this list current via your dashboard</span>
+          </div>
+          <div class="updates-grid" data-list-key="updatesList">
+            <article class="update-card">
+              <div class="project-tag">Research</div>
+              <h3>Published UX accessibility study</h3>
+              <p>
+                Led a cross-campus research project on inclusive onboarding patterns and presented findings at
+                the 2024 Design Futures symposium.
+              </p>
+            </article>
+            <article class="update-card">
+              <div class="project-tag">Leadership</div>
+              <h3>Launched the Design Leadership Club</h3>
+              <p>
+                Founded a student-led community with 60+ members focused on mentoring and portfolio reviews.
+              </p>
+            </article>
+            <article class="update-card">
+              <div class="project-tag">Academics</div>
+              <h3>GPA: 3.9 / 4.0</h3>
+              <p>
+                Recognized on the Dean’s List for three consecutive semesters while balancing project work.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-grid">
+          <div>
+            <h2>Let’s work together</h2>
+            <p data-edit-key="contactIntro">
+              I’m open to full-time roles, design leadership opportunities, and select consulting projects.
+              Let’s connect if you’re building thoughtful, people-first products.
+            </p>
+          </div>
+          <div class="contact-card">
+            <h3>Contact</h3>
+            <p>Email: alex.carter@email.com</p>
+            <p>Phone: (415) 555-0199</p>
+            <p>Location: San Francisco, CA</p>
+            <div class="contact-actions">
+              <a class="btn primary" href="mailto:alex.carter@email.com">Email me</a>
+              <a class="btn ghost" href="https://cal.com" target="_blank" rel="noreferrer">Schedule time</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Alex Carter</h3>
+          <p data-edit-key="footerTagline">Product Designer focused on clarity, craft, and collaboration.</p>
+        </div>
+        <div>
+          <h4>Highlights</h4>
+          <ul>
+            <li>Led 30+ product launches</li>
+            <li>Improved activation by 28%</li>
+            <li>Reduced churn by 16%</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:alex.carter@email.com">alex.carter@email.com</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.behance.net" target="_blank" rel="noreferrer">Behance</a></li>
+          </ul>
         </div>
       </div>
-    </div>
+      <p class="footer-note">© <span id="year"></span> Alex Carter. All rights reserved.</p>
+    </footer>
+
+    <button class="dashboard-toggle" id="dashboard-toggle" type="button" aria-expanded="false">
+      Dashboard
+    </button>
+
+    <aside class="dashboard" id="dashboard" aria-hidden="true">
+      <div class="dashboard-header">
+        <div>
+          <h3>Private dashboard</h3>
+          <p>Update your content without editing code.</p>
+        </div>
+        <button class="dashboard-close" id="dashboard-close" type="button" aria-label="Close dashboard">
+          ✕
+        </button>
+      </div>
+      <form class="dashboard-form" id="dashboard-form">
+        <div class="dashboard-section">
+          <h4>Hero & headline</h4>
+          <label>
+            Eyebrow
+            <input type="text" name="heroEyebrow" />
+          </label>
+          <label>
+            Headline
+            <input type="text" name="heroTitle" />
+          </label>
+          <label>
+            Intro text
+            <textarea name="heroSubtitle" rows="3"></textarea>
+          </label>
+        </div>
+        <div class="dashboard-section">
+          <h4>About section</h4>
+          <label>
+            Paragraph one
+            <textarea name="aboutParagraphOne" rows="3"></textarea>
+          </label>
+          <label>
+            Paragraph two
+            <textarea name="aboutParagraphTwo" rows="3"></textarea>
+          </label>
+        </div>
+        <div class="dashboard-section">
+          <h4>Add update or achievement</h4>
+          <label>
+            Category
+            <input type="text" name="updateCategory" placeholder="Research, Volunteering, GPA" />
+          </label>
+          <label>
+            Title
+            <input type="text" name="updateTitle" placeholder="Hospital volunteering program" />
+          </label>
+          <label>
+            Description
+            <textarea name="updateDescription" rows="3"></textarea>
+          </label>
+          <button class="btn primary" type="button" id="add-update">
+            Add update
+          </button>
+          <div class="update-list" id="update-list"></div>
+        </div>
+        <div class="dashboard-section">
+          <h4>Footer tagline</h4>
+          <label>
+            Tagline
+            <input type="text" name="footerTagline" />
+          </label>
+        </div>
+        <div class="dashboard-actions">
+          <button class="btn secondary" type="submit">Save changes</button>
+          <button class="btn ghost" type="button" id="reset-dashboard">Reset to default</button>
+        </div>
+      </form>
+    </aside>
 
     <script src="app.js"></script>
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
-    <script type="text/javascript" src="src/purify.js"></script>
   </body>
 </html>
